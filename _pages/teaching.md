@@ -10,6 +10,56 @@ nav_order: 6
 <!-- <h2>Teaching experience</h2> -->
 <p>Teaching engagements at West Virginia University, organized by semester.</p>
 
+<h3>Fall 2026</h3>
+
+**Courses:** ENVE 347: Introduction to Environmental Engineering; ENVE 347L: Introduction to Environmental Engineering Lab  
+**Department:** West Virginia University, Civil & Environmental Engineering  
+**Level:** Undergraduate core course and lab  
+
+<table>
+  <thead>
+    <tr>
+      <th>Role</th>
+      <th>Main duties</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Graduate Teaching Assistant (Lab Instructor) – ENVE 347L</td>
+      <td>
+        Prepare and deliver weekly lab sessions; 
+        supervise students during experiments and data analysis; 
+        grade lab reports and in-class assignments; 
+        hold office hours for technical and project support.
+      </td>
+    </tr>
+    <tr>
+      <td>Course and lab redesign – ENVE 347/347L</td>
+      <td>
+        Updated all lab materials; 
+        redesigned all course assessments to align with ABET student outcomes; 
+        revamping course content and pedagogy across the course and lab.
+      </td>
+    </tr>
+    <tr>
+      <td>Scaffolded Learning Workshop designer – ENVE 347L</td>
+      <td>
+        Designed a Scaffolded Learning Workshop format that replaces presentation-based final lab presentations 
+        with active, engaged learning.
+      </td>
+    </tr>
+    <tr>
+      <td>Module designer and co-instructor – ENVE 347 AI/ML module</td>
+      <td>
+        Delivering the AI/ML module for the third consecutive semester (since Fall 2025), 
+        using the AI-augmented consulting design introduced in Spring 2026.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 <h3>Spring 2026</h3>
 
 **Course:** CE 347: Introduction to Environmental Engineering – AI/ML module  
@@ -32,6 +82,7 @@ nav_order: 6
     </tr>
   </tbody>
 </table>
+
 ---
 <h3>Fall 2025</h3>
 
@@ -57,15 +108,16 @@ nav_order: 6
       </td>
     </tr>
     <tr>
-      <td>Module instructor – Risk assessment</td>
+      <td>Guest lecturer – Risk assessment</td>
       <td>
-        Taught a short module introducing environmental risk assessment concepts;
+        Delivered guest lectures introducing environmental risk assessment concepts;
         developed example problems and in-class delivery focused on exposure, dose–response, and uncertainty;
         led discussions on regulatory context and communication of risk. 
       </td>
     </tr>
   </tbody>
 </table>
+
 ---
 
 <h3>Spring 2025</h3>
@@ -94,4 +146,5 @@ nav_order: 6
     </tr>
   </tbody>
 </table>
+
 ---

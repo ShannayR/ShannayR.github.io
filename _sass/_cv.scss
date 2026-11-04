@@ -72,6 +72,21 @@ td.department {
   font-size: 0.8rem;
 }
 
+details.cv-collapsible {
+  margin-top: -0.5rem;
+  font-size: 0.8rem;
+
+  summary {
+    cursor: pointer;
+    color: var(--global-theme-color);
+  }
+
+  ul.items {
+    margin-top: 0.25rem;
+    margin-bottom: 0;
+  }
+}
+
 div.container-links {
   display: flex;
   flex-direction: row;
