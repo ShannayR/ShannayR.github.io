@@ -1,13 +1,12 @@
 ---
 layout: page
-title: Part 107 Unmanned Aerial Systems (UAS) certification 
+title: Part 107 Unmanned Aerial Systems (UAS) certification
 description: Federal Aviation Administration
 importance: 1
 category: fun
 date: 2025-01-28
 related_publications: true
 ---
-
 
 ## Soaring to New Heights: My Journey to Becoming an FAA-Certified Drone Pilot
 

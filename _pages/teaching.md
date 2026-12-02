@@ -14,7 +14,7 @@ nav_order: 6
 
 **Courses:** ENVE 347: Introduction to Environmental Engineering; ENVE 347L: Introduction to Environmental Engineering Lab  
 **Department:** West Virginia University, Civil & Environmental Engineering  
-**Level:** Undergraduate core course and lab  
+**Level:** Undergraduate core course and lab
 
 <table>
   <thead>
@@ -64,7 +64,7 @@ nav_order: 6
 
 **Course:** CE 347: Introduction to Environmental Engineering – AI/ML module  
 **Department:** West Virginia University, Civil & Environmental Engineering  
-**Level:** Undergraduate core course  
+**Level:** Undergraduate core course
 
 <table>
   <thead>
@@ -84,11 +84,12 @@ nav_order: 6
 </table>
 
 ---
+
 <h3>Fall 2025</h3>
 
 **Course:** CE 347: Introduction to Environmental Engineering – AI/ML module  
 **Department:** West Virginia University, Civil & Environmental Engineering  
-**Level:** Undergraduate core course  
+**Level:** Undergraduate core course
 
 <table>
   <thead>
@@ -124,7 +125,7 @@ nav_order: 6
 
 **Course:** ENVE/CE 347L: Introduction to Environmental Engineering Lab  
 **Department:** West Virginia University, Civil & Environmental Engineering  
-**Level:** Undergraduate lab  
+**Level:** Undergraduate lab
 
 <table>
   <thead>

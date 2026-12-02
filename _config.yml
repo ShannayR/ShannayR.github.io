@@ -4,16 +4,17 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Shannay
-middle_name: 
+middle_name:
 last_name: Rawal
 contact_note: >
   Reach me here!
-description: > # the ">" symbol means to ignore newlines until "footer_text:" # A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+description:
+  > # the ">" symbol means to ignore newlines until "footer_text:" # A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
   Personal website: Shannay Rawal | WVU
 footer_text: >
   A simple, whitespace theme based on the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  
+
 keywords: shannay rawal, jekyll, academic-website, WVU, al-folio # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 timezone: America/New_York # post dates and times are read in this time zone
@@ -89,7 +90,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Bears, Beets, Breaking News # blog_name will be displayed in your blog page
-blog_description: Musings. Daydreams. Wishful thoughts. 
+blog_description: Musings. Daydreams. Wishful thoughts.
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -645,9 +646,9 @@ jsonresume:
   - publications
   - projects
   - volunteer
-#  - awards
+  #  - awards
   - certificates
-#  - skills
+  #  - skills
   - languages
   - interests
 #  - references

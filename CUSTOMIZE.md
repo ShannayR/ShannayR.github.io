@@ -51,7 +51,7 @@ What this means is, if there is no resume data defined in [\_config.yml](_config
 
 ## Modifying the user and repository information
 
-The user and repository information is defined in [\_data/repositories.yml](_data/repositories.yml). You can add as many users and repositories as you want. Both informations are used in the `repositories` section.
+The user and repository information is defined in `_data/repositories.yml`. You can add as many users and repositories as you want. Both informations are used in the `repositories` section.
 
 ## Creating new pages
 
@@ -159,8 +159,7 @@ Depending on your specified footer behavior, the sign up form either will appear
 Since this template have a lot of content, you may want to remove some of it. The easiest way to achieve this and avoid merge conflicts when updating your code (as [pointed by CheariX ](https://github.com/alshedivat/al-folio/pull/2933#issuecomment-2571271117)) is to add the unwanted files to the `excludes` section in your `_config.yml` file instead of actually deleting them, for example:
 
 ```yml
-excludes:
-   ...
+excludes: ...
   - _news/announcement_*.md
   - _pages/blog.md
   - _posts/
@@ -237,8 +236,8 @@ You can also:
 
 To remove the repositories, you can:
 
-- delete the repositories page [\_pages/repositories.md](_pages/repositories.md)
-- delete [\_includes/repository/](_includes/repository/) directory
+- delete the repositories page `_pages/repositories.md`
+- delete `_includes/repository/` directory
 
 ## Adding Token for Lighthouse Badger
 

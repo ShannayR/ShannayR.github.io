@@ -33,5 +33,5 @@ profiles:
   - align: left
     image: Caroline_headshot.jpg
     content: about_caroline.md
-    image_circular: false # crops the image to make it circular 
+    image_circular: false # crops the image to make it circular
 ---
