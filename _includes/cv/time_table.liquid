@@ -31,7 +31,7 @@
           {% if content.title %}
             <h6 class="title font-weight-bold ml-1 ml-md-4">{{ content.title }}</h6>
           {% endif %}
-          {% if content.department or content.institution %}
+          {% if content.department or content.institution or content.degree %}
             <table class="table-cv ml-1 ml-md-4 institution">
               <tbody>
                 {% if content.institution %}
@@ -40,6 +40,14 @@
                       <i class="fa-solid fa-building-columns iconinstitution"></i>
                     </td>
                     <td class="institution">{{ content.institution }}</td>
+                  </tr>
+                {% endif %}
+                {% if content.degree %}
+                  <tr>
+                    <td style="vertical-align: top; text-align: center" class="institution">
+                      <i class="fa-solid fa-graduation-cap iconinstitution"></i>
+                    </td>
+                    <td class="institution">{{ content.degree }}</td>
                   </tr>
                 {% endif %}
                 {% if content.department %}
@@ -56,13 +64,20 @@
           {% if content.collapsible %}
             <details class="cv-collapsible ml-1 ml-md-4">
               <summary>{{ content.collapsible.summary }}</summary>
-              <ul class="items">
-                {% for item in content.collapsible.contents %}
-                  <li>
-                    <span class="item">{{ item }}</span>
-                  </li>
-                {% endfor %}
-              </ul>
+              {% if content.collapsible.contents %}
+                <ul class="items">
+                  {% for item in content.collapsible.contents %}
+                    <li>
+                      <span class="item">{{ item }}</span>
+                    </li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+              {% if content.collapsible.pdf %}
+                {% assign collapsible_pdf = content.collapsible.pdf | prepend: '/assets/pdf/' | relative_url %}
+                <embed src="{{ collapsible_pdf }}" type="application/pdf" width="100%" height="600px">
+                <a href="{{ collapsible_pdf }}" target="_blank" rel="noopener noreferrer">Download PDF</a>
+              {% endif %}
             </details>
           {% endif %}
           {% if content.maindescription %}
