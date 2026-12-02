@@ -49,7 +49,7 @@ group :other_plugins do
     # jekyll-3rd-party-libraries was removed from :jekyll_plugins because its
     # `css_parser (< 2.0)` ceiling blocked this upgrade; the vendored
     # _plugins/download-3rd-party.rb provides the equivalent functionality.
-    # css_parser >= 3.4 requires Ruby >= 3.3 (all CI workflows run 3.3.5).
+    # css_parser >= 3.4 requires Ruby >= 3.3 (CI workflows use the latest Ruby 3.3.x).
     # >= 3.3.0 also fixes GHSA-w3mx-4vv9-hjpg (incomplete fix of the above) and
     # GHSA-84w7-hpvm-rxx2 (ReDoS in expand_shorthand!).
     gem 'css_parser', '>= 3.3.0'
